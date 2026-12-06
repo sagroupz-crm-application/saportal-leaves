@@ -1,0 +1,745 @@
+openapi: 3.0.3
+info:
+  title: "SA Portal Leaves API"
+  version: 1.0.0
+  description: "Generated from the current Go route registrations. Source: routes/routes.go."
+servers:
+  - url: http://localhost:8009
+paths:
+  /api/v1/leaves/holidays/{id}:
+    delete:
+      operationId: delete_api_v1_leaves_holidays_id
+      summary: "DELETE /api/v1/leaves/holidays/{id}"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/balances:
+    get:
+      operationId: get_api_v1_leaves_balances
+      summary: "GET /api/v1/leaves/balances"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/holidays:
+    get:
+      operationId: get_api_v1_leaves_holidays
+      summary: "GET /api/v1/leaves/holidays"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/pending:
+    get:
+      operationId: get_api_v1_leaves_pending
+      summary: "GET /api/v1/leaves/pending"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/regularizations:
+    get:
+      operationId: get_api_v1_leaves_regularizations
+      summary: "GET /api/v1/leaves/regularizations"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests:
+    get:
+      operationId: get_api_v1_leaves_requests
+      summary: "GET /api/v1/leaves/requests"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}/history:
+    get:
+      operationId: get_api_v1_leaves_requests_id_history
+      summary: "GET /api/v1/leaves/requests/{id}/history"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/types:
+    get:
+      operationId: get_api_v1_leaves_types
+      summary: "GET /api/v1/leaves/types"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /healthz:
+    get:
+      operationId: get_healthz
+      summary: "GET /healthz"
+      tags: ["leaves"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /openapi.yaml:
+    get:
+      operationId: get_openapi_yaml
+      summary: "GET /openapi.yaml"
+      tags: ["leaves"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}:
+    patch:
+      operationId: patch_api_v1_leaves_requests_id
+      summary: "PATCH /api/v1/leaves/requests/{id}"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/types/{id}:
+    patch:
+      operationId: patch_api_v1_leaves_types_id
+      summary: "PATCH /api/v1/leaves/types/{id}"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/holidays:
+    post:
+      operationId: post_api_v1_leaves_holidays
+      summary: "POST /api/v1/leaves/holidays"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/regularizations:
+    post:
+      operationId: post_api_v1_leaves_regularizations
+      summary: "POST /api/v1/leaves/regularizations"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/regularizations/{id}/hr:
+    post:
+      operationId: post_api_v1_leaves_regularizations_id_hr
+      summary: "POST /api/v1/leaves/regularizations/{id}/hr"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/regularizations/{id}/lead:
+    post:
+      operationId: post_api_v1_leaves_regularizations_id_lead
+      summary: "POST /api/v1/leaves/regularizations/{id}/lead"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests:
+    post:
+      operationId: post_api_v1_leaves_requests
+      summary: "POST /api/v1/leaves/requests"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}/cancel:
+    post:
+      operationId: post_api_v1_leaves_requests_id_cancel
+      summary: "POST /api/v1/leaves/requests/{id}/cancel"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}/hr:
+    post:
+      operationId: post_api_v1_leaves_requests_id_hr
+      summary: "POST /api/v1/leaves/requests/{id}/hr"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}/lead:
+    post:
+      operationId: post_api_v1_leaves_requests_id_lead
+      summary: "POST /api/v1/leaves/requests/{id}/lead"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/requests/{id}/workflow:
+    post:
+      operationId: post_api_v1_leaves_requests_id_workflow
+      summary: "POST /api/v1/leaves/requests/{id}/workflow"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/types:
+    post:
+      operationId: post_api_v1_leaves_types
+      summary: "POST /api/v1/leaves/types"
+      tags: ["leaves"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/leaves/types/{id}/toggle:
+    post:
+      operationId: post_api_v1_leaves_types_id_toggle
+      summary: "POST /api/v1/leaves/types/{id}/toggle"
+      tags: ["leaves"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: sap_access
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: {type: string}
+            message: {type: string}
